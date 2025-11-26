@@ -1,1 +1,1 @@
-# Minigames-by-BlitzZX
+Minigames!
